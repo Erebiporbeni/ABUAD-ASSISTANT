@@ -1,4 +1,6 @@
-                Abuad Assist Architecture
+Abuad Assist maintains conversational context using session-based memory. Each user is assigned a unique session ID, allowing the chatbot to retrieve previous messages from Postgres Chat Memory. This enables natural, multi-turn conversations where the assistant remembers information shared earlier in the session. 
+
+                          Abuad Assist Architecture
 
                                       User
                                        │
